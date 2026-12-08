@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tarea 7 · Ayudamos a una comunidad de la prehistoria</title>
+
+  <style>
+    :root {
+      --background: #f4f6f7;
+      --surface: #fff;
+      --text: #203039;
+      --muted: #465860;
+      --border: #dce4e7;
+      --header: #253e50;
+      --accent: #176d70;
+      --accent-light: #e8f5f4;
+      --assessment: #286044;
+      --assessment-light: #edf6ef;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 1rem / 1.55 Arial, sans-serif;
+    }
+
+    .project-header {
+      padding: 0.75rem clamp(1rem, 3vw, 2rem);
+      background: var(--header);
+      color: #fff;
+    }
+
+    .project-header strong,
+    .project-header span {
+      display: block;
+    }
+
+    .project-header span {
+      font-size: 0.875rem;
+      color: #dbe8ef;
+    }
+
+    main {
+      max-width: 100rem;
+      margin-inline: auto;
+      padding: clamp(0.75rem, 2vw, 1.5rem);
+    }
+
+    .task,
+    .activity {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0.5rem;
+    }
+
+    .task {
+      padding: clamp(1rem, 2.5vw, 2rem);
+      border-top: 4px solid var(--accent);
+    }
+
+    .task-heading {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    h1 {
+      flex: 1;
+      margin: 0;
+      font-size: clamp(1.15rem, 2.4vw, 1.5rem);
+      line-height: 1.25;
+    }
+
+    .number {
+      display: inline-grid;
+      place-items: center;
+      flex: 0 0 2.5rem;
+      height: 2.5rem;
+      border-radius: 50%;
+      background: var(--accent-light);
+      color: var(--accent);
+      font-size: 0.9rem;
+      font-weight: bold;
+    }
+
+    .task .number {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .duration {
+      padding: 0.25rem 0.6rem;
+      border-radius: 0.3rem;
+      background: var(--background);
+      font-size: 0.9rem;
+      font-weight: bold;
+      white-space: nowrap;
+    }
+
+    .task-copy {
+      max-width: 75ch;
+    }
+
+    h2 {
+      margin: 1.4rem 0 0.4rem;
+      font-size: 1rem;
+    }
+
+    p,
+    ul {
+      margin: 0 0 0.75rem;
+    }
+
+    ul {
+      padding-left: 1.35rem;
+    }
+
+    .activities {
+      display: grid;
+      gap: 0.65rem;
+      margin-top: 1rem;
+    }
+
+    .activity summary {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem 0.75rem;
+      padding: 0.85rem 1rem;
+      list-style: none;
+      cursor: pointer;
+    }
+
+    .activity summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .activity-title {
+      flex: 1 1 16rem;
+      font-weight: bold;
+    }
+
+    .assessment {
+      padding: 0.2rem 0.55rem;
+      border-radius: 0.3rem;
+      background: var(--assessment-light);
+      color: var(--assessment);
+      font-size: 0.85rem;
+    }
+
+    .chevron {
+      width: 0.55rem;
+      height: 0.55rem;
+      margin-left: auto;
+      border-right: 2px solid var(--accent);
+      border-bottom: 2px solid var(--accent);
+      transform: rotate(45deg);
+    }
+
+    .activity[open] .chevron {
+      transform: rotate(225deg);
+    }
+
+    .activity summary:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .activity-content {
+      border-top: 1px solid var(--border);
+      padding: 1rem;
+      color: var(--muted);
+    }
+
+    .activity-content > :last-child,
+    .task-copy > :last-child {
+      margin-bottom: 0;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="project-header">
+    <strong>Proceso</strong>
+    <span>UOC · La Prehistoria: un viaje al pasado</span>
+  </header>
+
+  <main>
+    <section class="task" aria-labelledby="task-title">
+      <div class="task-heading">
+        <span class="number" aria-label="Tarea 7">t7</span>
+        <h1 id="task-title">Ayudamos a una comunidad de la prehistoria</h1>
+        <span class="duration" aria-label="17 horas">17 h</span>
+      </div>
+
+      <div class="task-copy">
+        <h2>Propósito de la tarea</h2>
+        <p>
+          Una comunidad de la prehistoria necesita vuestra ayuda. A través de una
+          historia en tres actos, descubriréis en qué época vive, qué ha ocurrido
+          y cómo podéis ayudar. En los laboratorios investigaréis cómo vivían las
+          personas de esa época y pondréis en práctica lo aprendido para resolver
+          vuestras misiones.
+        </p>
+
+        <h2>En esta tarea deberéis…</h2>
+        <ul>
+          <li>Seguir la historia en sus tres actos, investigar y realizar los laboratorios para resolver las misiones.</li>
+          <li>Poner en común los resultados y preparar una exposición oral.</li>
+          <li>Preparar el contenido del estand de la feria y elaborar los carteles de museo.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="activities" aria-label="Actividades de la tarea 7">
+      <details class="activity">
+        <summary>
+          <span class="number">a1</span>
+          <span class="activity-title">Estudio, diseño y realización de los laboratorios</span>
+          <span class="assessment">✓ Actividad de evaluación</span>
+          <span class="chevron" aria-hidden="true"></span>
+        </summary>
+        <div class="activity-content">
+          <ol>
+            <li><strong>Acto I.</strong> Hablad con Nara y descubrid en qué época vive.</li>
+            <li><strong>Acto II.</strong> Recibid vuestras misiones y realizad los laboratorios.</li>
+            <li><strong>Acto III.</strong> Descubrid cómo se resuelve la historia al terminar las misiones.</li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="activity">
+        <summary>
+          <span class="number">a2</span>
+          <span class="activity-title">Puesta en común y preparación de la exposición oral</span>
+          <span class="assessment">✓ Actividad de evaluación</span>
+          <span class="chevron" aria-hidden="true"></span>
+        </summary>
+        <div class="activity-content">
+          <p>Compartid los resultados de vuestras misiones y preparad una exposición oral en equipo.</p>
+        </div>
+      </details>
+
+      <details class="activity">
+        <summary>
+          <span class="number">a3</span>
+          <span class="activity-title">Preparación del contenido del estand de la feria</span>
+          <span class="assessment">✓ Actividad de evaluación</span>
+          <span class="chevron" aria-hidden="true"></span>
+        </summary>
+        <div class="activity-content">
+          <p>Seleccionad los objetos que vais a exponer y elaborad los carteles de museo para el estand.</p>
+        </div>
+      </details>
+    </section>
+  </main>
+</body>
+</html>
